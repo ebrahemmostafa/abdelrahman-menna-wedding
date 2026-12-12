@@ -302,7 +302,12 @@
       }
 
       function downloadCsv() {
-        const q = (v) => '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"';
+        // Guests type names and messages, so stop Excel reading "=..." etc. as a formula.
+        const q = (v) => {
+          let s = String(v == null ? "" : v);
+          if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;
+          return '"' + s.replace(/"/g, '""') + '"';
+        };
         const lines = [["Received", "Name(s)", "Reply", "Guests", "Message"].map(q).join(",")];
         rows.forEach((r) => lines.push([
           new Date(r.created_at).toISOString(),
