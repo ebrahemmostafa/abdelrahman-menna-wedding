@@ -31955,7 +31955,7 @@ const P3 = "./assets/images/floral-vase-6x28LN74.png",
             }
         }, []), h.jsxs("main", {
             className: "bg-background",
-            children: [h.jsx(T3, {}), h.jsx(zF, {
+            children: [h.jsx(zF, {
                 name1: ms.hero_name_1,
                 name2: ms.hero_name_2,
                 date: ms.wedding_date
