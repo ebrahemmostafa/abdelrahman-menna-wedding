@@ -31738,91 +31738,8 @@ function E3() {
                                     onChange: C => x(_, C.target.value),
                                     className: "bg-ivory border-[#c5a46d]/30 text-sage-dark placeholder:text-sage-dark/50 focus:border-[#c5a46d]",
                                     placeholder: e("rsvp.name")
-                                }), _ === 0 && h.jsx(Fr, {
-                                    type: "email",
-                                    required: !0,
-                                    value: E.email,
-                                    onChange: C => v(_, C.target.value),
-                                    className: "bg-ivory border-[#c5a46d]/30 text-sage-dark placeholder:text-sage-dark/50 focus:border-[#c5a46d]",
-                                    placeholder: e("rsvp.email")
-                                }), h.jsxs("div", {
-                                    className: "space-y-2",
-                                    children: [h.jsx(ht, {
-                                        htmlFor: `dietary-${_}`,
-                                        className: "text-sm text-sage-dark/80",
-                                        children: e("rsvp.dietary")
-                                    }), h.jsx(Fr, {
-                                        id: `dietary-${_}`,
-                                        value: E.dietaryRequirements,
-                                        onChange: C => y(_, C.target.value),
-                                        className: "bg-ivory border-[#c5a46d]/30 text-sage-dark placeholder:text-sage-dark/50 focus:border-[#c5a46d]",
-                                        placeholder: e("rsvp.dietaryPlaceholder")
-                                    })]
                                 })]
                             }, _))
-                        })]
-                    }), d.attendance === "yes" && h.jsxs("div", {
-                        className: "space-y-4",
-                        children: [h.jsx(ht, {
-                            className: "text-sage-dark font-medium text-base",
-                            children: e("rsvp.childrenQuestion")
-                        }), h.jsxs(fp, {
-                            value: i,
-                            onValueChange: E => {
-                                o(E), E === "no" && l(0), E === "yes" && a === 0 && l(1)
-                            },
-                            className: "flex flex-col gap-3",
-                            children: [h.jsxs("div", {
-                                className: "flex items-center space-x-2",
-                                children: [h.jsx(ra, {
-                                    value: "yes",
-                                    id: "children-yes",
-                                    className: "border-[#c5a46d] text-[#c5a46d]"
-                                }), h.jsx(ht, {
-                                    htmlFor: "children-yes",
-                                    className: "cursor-pointer text-sage-dark",
-                                    children: e("rsvp.childrenYes")
-                                })]
-                            }), h.jsxs("div", {
-                                className: "flex items-center space-x-2",
-                                children: [h.jsx(ra, {
-                                    value: "no",
-                                    id: "children-no",
-                                    className: "border-[#c5a46d] text-[#c5a46d]"
-                                }), h.jsx(ht, {
-                                    htmlFor: "children-no",
-                                    className: "cursor-pointer text-sage-dark",
-                                    children: e("rsvp.childrenNo")
-                                })]
-                            })]
-                        }), i === "yes" && h.jsxs("div", {
-                            className: "space-y-2",
-                            children: [h.jsx(ht, {
-                                className: "text-sm text-sage-dark/80",
-                                children: e("rsvp.childrenCount")
-                            }), h.jsxs("div", {
-                                className: "flex items-center gap-2",
-                                children: [h.jsx(It, {
-                                    type: "button",
-                                    variant: "outline",
-                                    size: "icon",
-                                    className: "h-10 w-10 border-[#c5a46d]/30 text-sage-dark hover:bg-[#c5a46d]/10",
-                                    onClick: () => l(Math.max(1, a - 1)),
-                                    disabled: a <= 1,
-                                    children: "-"
-                                }), h.jsx("span", {
-                                    className: "w-10 text-center text-lg font-medium text-sage-dark",
-                                    children: a
-                                }), h.jsx(It, {
-                                    type: "button",
-                                    variant: "outline",
-                                    size: "icon",
-                                    className: "h-10 w-10 border-[#c5a46d]/30 text-sage-dark hover:bg-[#c5a46d]/10",
-                                    onClick: () => l(Math.min(10, a + 1)),
-                                    disabled: a >= 10,
-                                    children: "+"
-                                })]
-                            })]
                         })]
                     }), h.jsxs("div", {
                         children: [h.jsx(ht, {
@@ -32067,36 +31984,6 @@ const P3 = "./assets/images/floral-vase-6x28LN74.png",
                     src: N3,
                     alt: "",
                     className: "w-16 md:w-20 h-auto opacity-80"
-                })
-            }), h.jsx(u4, {}), h.jsx("div", {
-                className: "bg-ivory flex flex-col items-center py-16 md:py-20",
-                children: h.jsx("img", {
-                    src: R3,
-                    alt: "",
-                    className: "w-24 md:w-32 h-auto opacity-80"
-                })
-            }), h.jsx(f4, {}), h.jsx("div", {
-                className: "bg-ivory flex justify-center py-16 md:py-20",
-                children: h.jsx("img", {
-                    src: A3,
-                    alt: "",
-                    className: "w-24 md:w-32 h-auto opacity-80"
-                })
-            }), h.jsx(h4, {}), h.jsx("div", {
-                className: "bg-ivory flex justify-center py-16 md:py-20",
-                children: h.jsx("img", {
-                    src: j3,
-                    alt: "",
-                    className: "w-24 md:w-32 h-auto opacity-80"
-                })
-            }), h.jsx(o4, {
-                enabled: !0
-            }), h.jsx("div", {
-                className: "bg-ivory flex justify-center py-10 md:py-14",
-                children: h.jsx("img", {
-                    src: D3,
-                    alt: "",
-                    className: "w-32 md:w-40 h-auto opacity-80"
                 })
             }), h.jsx(E3, {}), h.jsx("div", {
                 className: "bg-ivory flex justify-center py-16 md:py-20",
