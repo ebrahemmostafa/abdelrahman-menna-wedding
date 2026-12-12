@@ -16113,14 +16113,16 @@ const lD = {
             "events.subtitle": "Where we celebrate",
             "events.date": "Saturday, 2 January 2027",
             "events.openMaps": "Open in Maps",
-            "program.title": "Day Programme",
+            "program.title": "Event Timeline",
             "program.date": "Saturday, 2 January 2027",
-            "program.arrival": "Arrival",
+            "program.arrival": "Guest Entrance",
+            "program.begins": "Event Begins",
+            "program.note": "Kindly make sure to arrive on time, as we look forward to spending the entire occasion together with you.",
             "program.ceremony": "Ceremony",
             "program.cocktails": "Cocktails",
             "program.dinner": "Dinner",
             "program.cake": "Cutting the Cake",
-            "program.finish": "Finish",
+            "program.finish": "Event Concludes",
             "dress.title": "Dress Code",
             "dress.men": "Men",
             "dress.menDesc": "Dark suit and tie",
@@ -22242,7 +22244,7 @@ const GF = "Africa/Cairo";
 function qF(e) {
     const t = e.includes("T") ? e.split("T")[0] : e,
         [n, r, s] = t.split("-").map(Number),
-        i = `${n}-${String(r).padStart(2,"0")}-${String(s).padStart(2,"0")}T17:30:00`,
+        i = `${n}-${String(r).padStart(2,"0")}-${String(s).padStart(2,"0")}T17:45:00`,
         o = new Date().toLocaleString("en-US", {
             timeZone: GF
         }),
@@ -22522,7 +22524,7 @@ function r4() {
                             children: "·"
                         }), h.jsx("span", {
                             className: "font-display text-2xl",
-                            children: "5:30 – 7:30 PM"
+                            children: "5:45 – 7:30 PM"
                         })]
                     }), h.jsx("div", {
                         className: "w-12 h-px bg-gold/30 mx-auto"
@@ -22572,13 +22574,17 @@ function s4() {
     const {
         t: e
     } = At(), t = [{
-        time: "5:30 PM",
+        time: "5:45 PM",
         labelKey: "program.arrival",
         side: "right"
     }, {
+        time: "6:00 PM",
+        labelKey: "program.begins",
+        side: "left"
+    }, {
         time: "7:30 PM",
         labelKey: "program.finish",
-        side: "left"
+        side: "right"
     }];
     return h.jsx("section", {
         className: "section-padding relative overflow-hidden",
@@ -22662,6 +22668,24 @@ function s4() {
                         })]
                     }, n.time))
                 })]
+            }), h.jsx(te.p, {
+                initial: {
+                    opacity: 0,
+                    y: 16
+                },
+                whileInView: {
+                    opacity: 1,
+                    y: 0
+                },
+                viewport: {
+                    once: !0
+                },
+                transition: {
+                    duration: .6,
+                    delay: .3
+                },
+                className: "mt-12 max-w-md mx-auto text-center text-sage-dark/90 font-body text-lg leading-relaxed italic",
+                children: e("program.note")
             })]
         })
     })
@@ -31325,7 +31349,7 @@ function S3({
     const w = () => {
         const S = `Wedding ${t} & ${n}`,
             E = `Wedding of ${t} and ${n}`,
-            _ = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(S)}&dates=${x}T173000/${x}T193000&ctz=Africa/Cairo&location=${encodeURIComponent(s)}&details=${encodeURIComponent(E)}`;
+            _ = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(S)}&dates=${x}T174500/${x}T193000&ctz=Africa/Cairo&location=${encodeURIComponent(s)}&details=${encodeURIComponent(E)}`;
         window.open(_, "_blank")
     };
     return e === "no" ? h.jsx("section", {
@@ -31733,9 +31757,9 @@ function E3() {
                             className: "space-y-6",
                             children: c.map((E, _) => h.jsxs("div", {
                                 className: "p-4 bg-[#c5a46d]/5 rounded-lg space-y-4",
-                                children: [h.jsx(ht, {
+                                children: [_ > 0 && h.jsx(ht, {
                                     className: "text-sm text-sage-dark font-medium",
-                                    children: _ === 0 ? e("rsvp.person1") : `${e("rsvp.personN")} ${_+1}`
+                                    children: `${e("rsvp.personN")} ${_+1}`
                                 }), h.jsx(Fr, {
                                     required: !0,
                                     value: E.name,
@@ -31981,13 +32005,6 @@ const P3 = "./assets/images/floral-vase-6x28LN74.png",
                     src: O3,
                     alt: "",
                     className: "w-32 md:w-40 h-auto opacity-80"
-                })
-            }), h.jsx(i4, {}), h.jsx("div", {
-                className: "bg-ivory flex flex-col items-center py-16 md:py-20",
-                children: h.jsx("img", {
-                    src: N3,
-                    alt: "",
-                    className: "w-16 md:w-20 h-auto opacity-80"
                 })
             }), h.jsx(E3, {}), h.jsx("div", {
                 className: "bg-ivory flex justify-center py-16 md:py-20",
