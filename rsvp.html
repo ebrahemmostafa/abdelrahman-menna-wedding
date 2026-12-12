@@ -216,7 +216,7 @@
         if (!cfg.url || cfg.url.includes("YOUR-PROJECT")) {
           throw new Error("Supabase isn't set up yet: fill in js/supabase-config.js.");
         }
-        const res = await fetch(cfg.url.replace(/\/$/, "") + "/rest/v1/rpc/get_rsvps", {
+        const res = await fetch(cfg.url.replace(/\/$/, "") + "/rest/v1/rpc/get_menna_rsvps", {
           method: "POST",
           headers: Object.assign(
             { "Content-Type": "application/json", apikey: cfg.anonKey },

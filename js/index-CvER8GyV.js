@@ -31261,7 +31261,7 @@ function x3() {
             };
             const {
                 error: n
-            } = await rd.from("rsvps").insert({
+            } = await rd.from("menna_rsvps").insert({
                 attendance: e.attendance,
                 guest_count: e.attendance === "yes" ? e.guest_count : 0,
                 guest_names: e.full_name,
